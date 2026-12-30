@@ -1,0 +1,418 @@
+.field-notes {
+  color: var(--text-color);
+}
+
+.field-notes .editorial-section {
+  max-width: 1120px;
+  margin: auto;
+  padding: 44px 24px;
+}
+
+.field-notes p {
+  margin: 0 0 18px;
+}
+
+.field-notes p:last-child {
+  margin-bottom: 0;
+}
+
+.field-notes .eyebrow,
+.field-notes small {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  line-height: 1.7;
+  text-transform: uppercase;
+}
+
+.field-notes .eyebrow {
+  margin-bottom: 12px;
+}
+
+.field-notes h2 {
+  font-size: clamp(40px, 5vw, 58px);
+}
+
+.field-notes h3 {
+  margin: 12px 0;
+  font-size: 34px;
+}
+
+.field-notes em,
+.field-notes .reflection,
+.field-notes .portrait-print figcaption {
+  font-family: var(--accent-font-family);
+  font-weight: 400;
+}
+
+.field-notes h2 em {
+  font-size: 1.06em;
+}
+
+.field-notes.intro .editorial-section {
+  padding-top: 30px;
+  padding-bottom: 48px;
+}
+
+.field-notes .intro-layout,
+.field-notes .intro-bottom,
+.field-notes .content-row {
+  display: grid;
+  gap: 28px;
+}
+
+.field-notes h1 {
+  position: relative;
+  z-index: 1;
+  margin: 18px 0 0;
+  font-size: clamp(70px, 10vw, 108px);
+  line-height: 0.87;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+}
+
+.field-notes h1 em {
+  display: inline-block;
+  margin: 3px 0;
+  font-size: 0.94em;
+  line-height: 0.98;
+  letter-spacing: -3px;
+  text-transform: none;
+}
+
+.field-notes .last-line {
+  display: block;
+  color: #c44d34;
+}
+
+.field-notes .portrait-stage {
+  position: relative;
+  width: min(80%, 265px);
+  margin: 20px auto 35px;
+  padding: 22px 12px 24px 0;
+}
+
+.field-notes .portrait-stage::before {
+  position: absolute;
+  inset: 0 -8px 2px -12px;
+  border: 1px solid var(--text-color);
+  border-radius: 50%;
+  transform: rotate(-18deg);
+  content: '';
+}
+
+.field-notes .portrait-print {
+  position: relative;
+  margin: 0;
+  padding: 9px 9px 22px;
+  background: var(--print-color);
+  box-shadow: 7px 8px 0 rgb(20 77 107 / 9%);
+  transform: rotate(5deg);
+}
+
+.field-notes .portrait-print img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.field-notes .portrait-print figcaption {
+  margin-top: 12px;
+  font-size: 23px;
+  font-style: italic;
+  line-height: 1;
+  padding-left: 8px;
+  text-align: left;
+}
+
+.field-notes .portrait-badge {
+  position: absolute;
+  right: -5px;
+  bottom: -8px;
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  border: 1px solid var(--text-color);
+  border-radius: 50%;
+  background: var(--gold-color);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(10deg);
+}
+
+.field-notes .portrait-badge p {
+  margin: 0;
+}
+
+.field-notes .intro-bottom {
+  margin-top: 26px;
+}
+
+.field-notes .reflection {
+  font-size: clamp(27px, 3vw, 36px);
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.field-notes.values,
+.field-notes.sports {
+  background: var(--navy-color);
+  color: var(--background-color);
+}
+
+.field-notes.values .editorial-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 28px;
+  padding-top: 21px;
+  padding-bottom: 21px;
+  font-family: var(--heading-font-family);
+  font-size: 21px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.field-notes.values .editorial-section > div + div::before {
+  margin-right: 22px;
+  color: var(--gold-color);
+  content: '✳';
+}
+
+.field-notes.values p {
+  display: inline;
+}
+
+.field-notes .section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.field-notes .section-aside {
+  max-width: 160px;
+  font-size: 12px;
+}
+
+.field-notes .journal-grid {
+  display: grid;
+  gap: 28px;
+}
+
+.field-notes .featured-story {
+  padding: 28px;
+  border-radius: 2px 2px 52px;
+  background: var(--gold-color);
+}
+
+.field-notes .featured-story::before {
+  display: block;
+  margin-bottom: 26px;
+  font-family: var(--accent-font-family);
+  font-size: 60px;
+  font-style: italic;
+  line-height: 1;
+  content: '01 /';
+}
+
+.field-notes .journal-story {
+  padding-top: 20px;
+  border-top: 1px solid currentcolor;
+}
+
+.field-notes .journal-story p,
+.field-notes .featured-story p {
+  font-size: 15px;
+}
+
+.field-notes .journal-story .eyebrow,
+.field-notes .featured-story .eyebrow {
+  font-size: 11px;
+}
+
+.field-notes.sports .editorial-section {
+  display: grid;
+  align-items: center;
+  gap: 36px;
+}
+
+.field-notes.sports h2 {
+  font-size: clamp(48px, 6vw, 70px);
+}
+
+.field-notes.closing em {
+  font-size: 28px;
+}
+
+.field-notes.sports h2 em {
+  color: var(--gold-color);
+}
+
+.field-notes .sports-copy > p:not(.eyebrow) {
+  margin-top: 24px;
+}
+
+.field-notes.sports a:any-link {
+  padding: 10px 0;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--gold-color);
+  text-underline-offset: 6px;
+}
+
+.field-notes .coaching-photo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  width: 100%;
+  min-height: 330px;
+  margin: 0;
+  padding: 40px 24px 48px;
+  overflow: hidden;
+  border: 1px solid #7c9da8;
+  border-radius: 180px 180px 0 0;
+  background: #25627c;
+  text-align: center;
+}
+
+.field-notes .coaching-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.field-notes .coaching-photo:has(img) {
+  padding: 0 0 30px;
+}
+
+.field-notes .coaching-photo > div + div {
+  margin-top: 18px;
+  font-size: 13px;
+}
+
+.field-notes .coaching-photo::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 28px;
+  background: var(--sunset-stripes);
+  content: '';
+}
+
+.field-notes .project-row {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  padding: 28px 0;
+  border-top: 1px solid var(--rule-color);
+}
+
+.field-notes .project-row > div:last-child {
+  grid-column: 2;
+}
+
+.field-notes .project-row h3 {
+  margin: 0;
+}
+
+.field-notes .project-number {
+  font-family: var(--accent-font-family);
+  font-size: 28px;
+  font-style: italic;
+  line-height: 1;
+}
+
+.field-notes.about .editorial-section {
+  border-top: 1px solid var(--text-color);
+}
+
+.field-notes.closing {
+  background: var(--aqua-color);
+}
+
+.field-notes.closing .content-row {
+  align-items: center;
+}
+
+.field-notes.closing h2 {
+  font-size: 40px;
+  text-transform: uppercase;
+}
+
+@media (width >= 600px) {
+  .field-notes .editorial-section {
+    padding-right: 6%;
+    padding-left: 6%;
+  }
+
+  .field-notes .intro-layout {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+  }
+
+  .field-notes .portrait-stage {
+    width: min(85%, 265px);
+    margin: 25px auto;
+  }
+
+  .field-notes .intro-bottom,
+  .field-notes.about .content-row {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 42px;
+  }
+
+  .field-notes .journal-grid {
+    grid-template-columns: 1.1fr 1fr;
+  }
+
+  .field-notes .featured-story {
+    grid-row: span 2;
+  }
+
+  .field-notes .section-aside {
+    display: block;
+  }
+
+  .field-notes.sports .editorial-section {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .field-notes .project-row {
+    grid-template-columns: 40px 1fr 1fr;
+    gap: 24px;
+  }
+
+  .field-notes .project-row > div:last-child {
+    grid-column: auto;
+  }
+
+  .field-notes.closing .content-row {
+    grid-template-columns: 1.6fr 1fr;
+  }
+}
+
+@media (width >= 900px) {
+  .field-notes .editorial-section {
+    padding-top: 58px;
+    padding-bottom: 58px;
+  }
+
+  .field-notes .portrait-stage {
+    width: 300px;
+  }
+
+  .field-notes .coaching-photo {
+    min-height: 410px;
+  }
+}
