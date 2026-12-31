@@ -117,6 +117,7 @@ export default async function decorate(block) {
   const navMeta = getMetadata('nav');
   const navPath = navMeta ? new URL(navMeta, window.location).pathname : '/nav';
   const fragment = await loadFragment(navPath);
+  if (!fragment) return;
 
   // decorate nav DOM
   block.textContent = '';
@@ -131,14 +132,27 @@ export default async function decorate(block) {
   });
 
   const navBrand = nav.querySelector('.nav-brand');
-  const brandLink = navBrand.querySelector('.button');
+  const homeLink = navBrand?.querySelector('a');
+  const logo = homeLink?.querySelector('img');
+  if (logo && !homeLink.textContent.trim() && !homeLink.hasAttribute('aria-label')) {
+    homeLink.setAttribute('aria-label', logo.alt.trim() || 'Home');
+  }
+  const brandLink = navBrand?.querySelector('.button');
   if (brandLink) {
     brandLink.className = '';
-    brandLink.closest('.button-container').className = '';
+    const buttonWrapper = brandLink.closest('.button-wrapper, .button-container');
+    if (buttonWrapper) buttonWrapper.className = '';
   }
 
   const navSections = nav.querySelector('.nav-sections');
   if (navSections) {
+    navSections.querySelectorAll('a[href]').forEach((link) => {
+      const target = new URL(link.href);
+      const currentPath = window.location.pathname.replace(/\/$/, '');
+      if (!target.hash && target.pathname.replace(/\/$/, '') === currentPath) {
+        link.setAttribute('aria-current', 'page');
+      }
+    });
     navSections.querySelectorAll(':scope .default-content-wrapper > ul > li').forEach((navSection) => {
       if (navSection.querySelector('ul')) navSection.classList.add('nav-drop');
       navSection.addEventListener('click', () => {

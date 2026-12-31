@@ -12,21 +12,7 @@
 
 :root {
   /* colors */
-  --background-color: white;
-  --light-color: #f8f8f8;
   --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
-
-  /* fonts */
-  --body-font-family: roboto, roboto-fallback, sans-serif;
-  --heading-font-family: roboto-condensed, roboto-condensed-fallback, sans-serif;
-
-  /* body sizes */
-  --body-font-size-m: 22px;
-  --body-font-size-s: 19px;
-  --body-font-size-xs: 17px;
 
   /* heading sizes */
   --heading-font-size-xxl: 55px;
@@ -38,6 +24,30 @@
 
   /* nav height */
   --nav-height: 64px;
+  --navy-color: #144d6b;
+  --coral-color: #f56445;
+  --gold-color: #f3ca4f;
+  --aqua-color: #2dc1cc;
+  --print-color: #fffaf0;
+  --rule-color: #c8c5b6;
+  --background-color: #f7efdf;
+  --text-color: var(--navy-color);
+  --link-color: var(--navy-color);
+  --link-hover-color: #99402d;
+  --light-color: #eee6d6;
+  --body-font-family: 'DM Sans', roboto-fallback, sans-serif;
+  --heading-font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --accent-font-family: 'Instrument Serif', georgia, serif;
+  --body-font-size-m: 16px;
+  --body-font-size-s: 14px;
+  --body-font-size-xs: 12px;
+  --sunset-stripes: linear-gradient(
+    180deg,
+    var(--aqua-color) 0 25%,
+    var(--gold-color) 25% 50%,
+    #f3923b 50% 75%,
+    var(--coral-color) 75%
+  );
 }
 
 /* fallback fonts */
@@ -322,4 +332,98 @@ main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
   padding: 40px 0;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 800;
+  line-height: 1.05;
+}
+
+:focus-visible {
+  outline: 3px solid var(--coral-color);
+  outline-offset: 5px;
+}
+
+html {
+  scroll-padding-top: 24px;
+}
+
+body.field-notes header {
+  height: auto;
+  min-height: var(--nav-height);
+}
+
+body.field-notes main > .section {
+  margin: 0;
+}
+
+body.field-notes main > .section > div {
+  max-width: none;
+  padding: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 10;
+  padding: 12px 20px;
+  background: var(--navy-color);
+  color: var(--background-color);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  color: var(--background-color);
+  transform: translateY(0);
+}
+
+/* A quieter personal homepage, with the name and introduction leading. */
+body.personal {
+  --background-color: #faf8f3;
+  --rule-color: #deded6;
+  --body-font-size-m: 16px;
+
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+body.personal.appear {
+  display: flex;
+  flex-direction: column;
+}
+
+body.personal > header,
+body.personal > main {
+  flex-shrink: 0;
+}
+
+body.personal > footer {
+  flex: 1 0 auto;
+  color: #fffaf0;
+}
+
+body.personal > footer:has(.footer[data-block-status="loaded"]) {
+  background-color: #154d6b;
+}
+
+body.personal header {
+  height: auto;
+  min-height: 80px;
+}
+
+body.personal main > .section {
+  margin: 0;
+}
+
+body.personal main > .section > div {
+  max-width: none;
+  padding: 0;
 }
