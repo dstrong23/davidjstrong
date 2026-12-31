@@ -65,7 +65,7 @@ The Professional Experience link must point to `/work` on the authored site, not
 Author these as separate documents in the same mounted content folder:
 
 - **nav** → `/nav`: first section contains the DS logo, linked to `/`, with alt text **David Strong — home**. Use the existing `/icons/ds-monogram.svg` asset (insert it as an image; the logo SVG is in the code repository). Second section contains a one-item bulleted list: **Professional Experience**, linked to `/work`. Separate the two sections using an AEM section break: a paragraph containing only `---` outside any table.
-- **footer** → `/footer`: one paragraph, **David Strong**.
+- **footer** → `/footer`: three paragraphs: **David Strong**, **LinkedIn** linked to `https://www.linkedin.com/in/djstrong/`, and **davidjstrong.com** linked to `https://davidjstrong.com/`. Keep these outside any table; the footer lays them out responsively.
 
 About, Writing, and Coaching are currently hidden. Do not add their navigation links or homepage rows yet. The navy background and cream text come from the code; do not manually color the authored content.
 

@@ -39,6 +39,10 @@ body.personal .footer > div {
   border-top: 1px solid #154d6b;
 }
 
+body.personal .footer p {
+  font-size: 14px;
+}
+
 body.personal .footer p:first-child {
   letter-spacing: 0;
   text-transform: none;
@@ -58,4 +62,6 @@ body.personal .footer {
 
 body.personal .footer a:any-link {
   color: #fffaf0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }

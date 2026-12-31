@@ -390,6 +390,25 @@ body.personal {
   --background-color: #faf8f3;
   --rule-color: #deded6;
   --body-font-size-m: 16px;
+
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+body.personal.appear {
+  display: flex;
+  flex-direction: column;
+}
+
+body.personal > header,
+body.personal > main {
+  flex-shrink: 0;
+}
+
+body.personal > footer {
+  flex: 1 0 auto;
+  background-color: #154d6b;
+  color: #fffaf0;
 }
 
 body.personal header {
