@@ -407,8 +407,11 @@ body.personal > main {
 
 body.personal > footer {
   flex: 1 0 auto;
-  background-color: #154d6b;
   color: #fffaf0;
+}
+
+body.personal > footer:has(.footer[data-block-status="loaded"]) {
+  background-color: #154d6b;
 }
 
 body.personal header {
