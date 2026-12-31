@@ -1,7 +1,15 @@
-Please always provide the [GitHub issue(s)](../issues) your PR is for, as well as test URLs where your change can be observed (before and after):
+## Change
 
-Fix #<gh-issue-id>
+Describe the problem and resulting behavior.
 
-Test URLs:
-- Before: https://main--davidjstrong--dstrong23.aem.live/
-- After: https://<branch>--davidjstrong--dstrong23.aem.live/
+## Validation
+
+- [ ] `npm run lint`
+- [ ] Home and Professional Experience checked on desktop and mobile
+- [ ] Internal links and assets checked
+
+## Preview
+
+Run `npm run dev`, then open http://localhost:3002/ and http://localhost:3002/work/.
+
+Include screenshots or a hosted preview when available. GitHub Pages deploys `site/` from main after merge.
